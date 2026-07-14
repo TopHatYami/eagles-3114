@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Cache Valley Eagles #3114</title>
+
+  <meta
+    name="description"
+    content="Cache Valley Eagles #3114 in Logan, Utah. Events, membership, community giving, hall rental, and contact information."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Source+Sans+3:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">
+        <div class="logo-mark">3114</div>
+        <div>
+          <strong>Cache Valley Eagles</strong>
+          <span>Fraternal Order of Eagles</span>
+        </div>
+      </a>
+
+      <button
+        class="menu-button"
+        id="menuButton"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        ☰
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <a href="#events">Events</a>
+        <a href="#membership">Membership</a>
+        <a href="#charities">Charities</a>
+        <a href="#rental">Hall Rental</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-layout">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">People Helping People</p>
+
+          <h1>Cache Valley Eagles #3114</h1>
+
+          <p>
+            A local gathering place in Logan for friendship, service, community
+            events, and the Eagles tradition of people helping people.
+          </p>
+
+          <p class="hero-note">
+            Join us for weekly events, local fundraisers, member activities, and
+            private hall rentals.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#events" class="btn btn-primary">View Events</a>
+            <a href="#contact" class="btn btn-secondary">Visit the Aerie</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" data-reveal>
+          <h2>Weekly Highlights</h2>
+          <p class="card-intro">
+            A quick look at regular activity around the Aerie.
+          </p>
+          <div id="featuredEvents"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card-grid">
+        <article class="info-card" data-reveal>
+          <h2>Events</h2>
+          <p>Meals, games, meetings, live entertainment, and community nights.</p>
+          <a href="#events">See events</a>
+        </article>
+
+        <article class="info-card" data-reveal>
+          <h2>Membership</h2>
+          <p>Learn how to get involved, ask questions, and connect with local members.</p>
+          <a href="#membership">Join us</a>
+        </article>
+
+        <article class="info-card" data-reveal>
+          <h2>Charities</h2>
+          <p>Support local causes through fundraisers, service, and member giving.</p>
+          <a href="#charities">Learn more</a>
+        </article>
+
+        <article class="info-card" data-reveal>
+          <h2>Hall Rental</h2>
+          <p>Ask about space for celebrations, memorials, meetings, and private events.</p>
+          <a href="#rental">Rental info</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-light" id="events">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Calendar</p>
+          <h2>Upcoming Events</h2>
+          <p>
+            Check back often for featured nights, member meetings, and public-facing
+            events. Schedules can change, so call ahead if you are making special plans.
+          </p>
+        </div>
+
+        <div class="calendar-shell" data-reveal>
+          <div class="calendar-controls">
+            <div class="calendar-toolbar" id="calendarToolbar"></div>
+            <div class="calendar-filter-row">
+              <label class="calendar-filter">
+                <span>Filter</span>
+                <select id="calendarFilter">
+                  <option value="all">All Events</option>
+                  <option value="meetings">Meetings</option>
+                  <option value="games">Games & Tournaments</option>
+                  <option value="social">Social & Entertainment</option>
+                </select>
+              </label>
+              <button
+                class="calendar-toggle"
+                id="calendarToggle"
+                type="button"
+                aria-expanded="false"
+              >
+                Load Calendar
+              </button>
+            </div>
+          </div>
+          <div class="calendar-content" id="calendarContent">
+            <div class="calendar-month" id="eventsGrid"></div>
+            <div class="calendar-detail" id="calendarDetail">
+              <p>Select a highlighted date to view event details.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="membership">
+      <div class="container split-layout" data-reveal>
+        <div>
+          <p class="eyebrow">Membership</p>
+          <h2>Become an Eagle</h2>
+          <p>
+            Cache Valley Eagles #3114 brings together people who care about local
+            connection, service, and supporting the community.
+          </p>
+          <p>
+            Membership is a good fit for people who want a welcoming place to gather,
+            volunteer, attend events, and take part in Aerie activities year-round.
+          </p>
+          <a href="#contact" class="btn btn-primary">Ask About Membership</a>
+        </div>
+
+        <div class="panel">
+          <h3>What to Ask About</h3>
+          <ul class="check-list">
+            <li>Membership types and eligibility</li>
+            <li>Dues, renewals, and meeting schedules</li>
+            <li>Volunteer and fundraiser opportunities</li>
+            <li>Regular social events and member activities</li>
+            <li>How to visit and meet current members</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="charities">
+      <div class="container split-layout" data-reveal>
+        <div>
+          <p class="eyebrow">Community</p>
+          <h2>Charities & Giving</h2>
+          <p>
+            Service is at the heart of the Eagles. Cache Valley Eagles #3114 supports
+            local causes through fundraising events, raffles, volunteer effort, and
+            member-led giving across Cache Valley.
+          </p>
+        </div>
+
+        <div class="stat-card">
+          <p class="stat-label">Charity of the Month</p>
+          <h3>Spinal Cord Injury Fund</h3>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="rental">
+      <div class="container split-layout" data-reveal>
+        <div>
+          <p class="eyebrow">Hall Rental</p>
+          <h2>Host Your Event at the Eagles</h2>
+          <p>
+            Looking for a place to host a celebration, fundraiser, meeting, memorial,
+            or private gathering? Share the basics below and the Aerie can follow up
+            about availability and rental details.
+          </p>
+        </div>
+
+        <form class="form-card" id="rentalForm">
+          <label>
+            Name
+            <input type="text" name="name" required />
+          </label>
+
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+
+          <label>
+            Event Type
+            <input
+              type="text"
+              name="eventType"
+              placeholder="Birthday, fundraiser, meeting..."
+            />
+          </label>
+
+          <label>
+            Message
+            <textarea
+              name="message"
+              rows="5"
+              placeholder="Preferred date, estimated guest count, and any setup needs"
+              required
+            ></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Send Inquiry</button>
+
+          <p class="form-status" id="formStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2>Visit Cache Valley Eagles #3114</h2>
+          <p>
+            The Aerie is located in Logan, Utah. Call for current event details,
+            membership questions, or hall rental availability.
+          </p>
+        </div>
+
+        <div class="contact-card" data-reveal>
+          <div class="contact-list">
+            <p><strong>Address:</strong> 170 W 900 N, Logan, UT 84321</p>
+            <p><strong>Phone:</strong> <a href="tel:+14357572299">(435) 757-2299</a></p>
+            <p><strong>Best for:</strong> Event questions, membership information, and rentals</p>
+          </div>
+
+          <div class="contact-actions">
+            <a
+              class="btn btn-secondary"
+              href="https://www.google.com/maps/search/?api=1&query=170+W+900+N+Logan+UT+84321"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Get Directions
+            </a>
+
+            <a class="btn btn-primary" href="tel:+14357572299">Call the Aerie</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Cache Valley Eagles #3114</p>
+      <p>Logan, Utah · Fraternal Order of Eagles</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
